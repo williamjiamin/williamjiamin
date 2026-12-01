@@ -39,17 +39,24 @@ I build across AI, iOS, Python, education, and creative tooling. A lot of my wor
 
 ## Featured builds
 
+<!-- C6:FEATURED:BEGIN -->
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/williamjiamin/SimpleBible">SimpleBible</a></h3>
+      <h3><a href="https://simplebiblereader.com/">SimpleBible</a></h3>
       <p>An iOS Bible app with AI study guidance, voice reading, semantic search, and daily verses.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/williamjiamin/Simple-Pattern">Simple-Pattern</a></h3>
-      <p>A more design-forward iOS utility with custom patterns, privacy-minded features, and a polished product feel.</p>
+      <p>An iOS utility with custom patterns, privacy-minded features, and a polished product feel.</p>
     </td>
   </tr>
+</table>
+<!-- C6:FEATURED:END -->
+
+## Earlier builds
+
+<table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/williamjiamin/GetMeJarvis">GetMeJarvis</a></h3>
